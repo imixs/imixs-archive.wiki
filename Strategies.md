@@ -13,6 +13,7 @@ The disadvantage here is, that the Imixs-Workflow engine is not aware if and whe
 * The process can use the MapReduce concepts
 * The process scales 
 * The Workflow System is not influenced by the archive process (performance, memory)
+* The existing security from Imxis-Workflow can be used by Hadoop to access Imixs-Workflow and not additional security must be implemented.
 
 ## Cons
 * The data between hadoop and imixs-workflow is not to any time synchron
@@ -43,4 +44,5 @@ In the 'Workflow Push' strategy the archive process is directly coupled to the w
 * The process is time consuming and slows down the overall performance from the workflow engine
 * The process is memory consuming
 * The process have to be embedded into the running transaction which increases the complexity
+* Hadoop must be accessible via the internet and additional security must be implemented on both sides. 
 
